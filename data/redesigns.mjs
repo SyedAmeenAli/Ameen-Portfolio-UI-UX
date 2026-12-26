@@ -1,0 +1,145 @@
+// The three redesign studies, in plain words. n matches data-n on both phones. A note with is:'new' has nothing to point at in today's app.
+export const STUDIES = {
+  spotify: {
+    intro: 'Spotify is great when you know what you want. When you don’t, it shows you a bit of everything. I redrew it around three ordinary moments: carrying on, having twenty minutes, and only remembering the cover.',
+    tones: ['#ffffff', '#d9c8f4', '#ffd0a6'],
+    screens: [
+      ['home', 'Home', 'Fewer things to choose from', [
+        ['The cover is the room', 'Today it’s eight small tiles. In mine it’s one big cover, and its colours fill the phone. Swipe for the next one.'],
+        ['It asks how long you’ve got', 'Pick 20 minutes and you get songs that finish in 20 minutes, with the time on the clock.', 'new'],
+        ['The rest is only yours', 'What you saved and what you play a lot, as pictures you can hit with a thumb. No suggestions.'],
+      ]],
+      ['player', 'Player', 'The cover is the whole screen', [
+        ['The cover goes to the edges', 'Swipe it left to skip.'],
+        ['You can see the song', 'The thin line becomes the shape of the song, so you can jump to the loud part. It also says what time it ends.'],
+        ['Next up is already there', 'Today it’s behind the small icon at the bottom right. Here you see the next two songs and when they start.'],
+      ]],
+      ['search', 'Search', 'For when you’ve forgotten the name', [
+        ['Typing still works', 'One box, same place. Nothing to relearn.'],
+        ['Or slide to the colour', 'Names slip away and covers stick. So the coloured category tiles are gone, and your own covers are lined up by colour instead.'],
+      ]],
+    ],
+    jump: [['home', 'Home'], ['player', 'Player'], ['search', 'Search'], ['library', 'Library'], ['trip', 'Ends on time']],
+    tasks: [['You’ve got a 20 minute bus ride', 'Get music that ends when it does.', 'On Home, tap 20 min, then Play.'], ['There was a song with a purple cover', 'Find it without typing.', 'Search, then slide along the covers.'], ['Skip to the loud part', 'In any song that’s playing.', 'Open the player and tap the tall bars.']],
+    colours: [['#1ed760', 'Green', 'Only for play and for time'], ['#121212', 'Black', 'The background, so covers do the talking'], ['#ffffff', 'White', 'Words and the main button'], ['cover', 'The cover', 'Taken from whatever is in front of you']],
+    font: ['Figtree', 'Figtree', 'Spotify’s own typeface isn’t free to use. Figtree is close and free.', 'Ends at 10:16'],
+    sound: 'The songs are little loops your browser makes up. The artists are invented and the covers are my own posters.',
+    why: ['Is this a real complaint?', 'When Spotify tried a new home feed, people on its own forum asked for their daily mixes back, and for shortcuts they could put in their own order.', ['Read the thread on Spotify Community', 'https://community.spotify.com/t5/App-Features/New-Home-Feed-Interface/m-p/5523721']],
+    cost: ['What it costs', 'Home is where Spotify introduces new music. If suggestions leave Home they need a good place of their own, or new artists lose out.'],
+    test: ['What I’d test first', 'Whether the colour strip still works with two thousand songs. I only have 26.'],
+  },
+  pinterest: {
+    intro: 'You save a picture of a red chair. Was it the red, or the chair? Today Pinterest has to guess. In my version you tell it.',
+    tones: ['#ffffff', '#ffd3cf', '#cfe3d6'],
+    screens: [
+      ['home', 'Home', 'A wall with no edges', [
+        ['Move in any direction', 'Today it’s two columns that only go down. Mine goes every way and never ends. Under each pin it says why it’s there.'],
+        ['Your boards are the menu', 'They have pictures, and the whole wall rearranges itself around the one you pick.'],
+        ['Stand back', 'One tap and every pin files itself by shape. Hold a pin to drop it on your table.', 'new'],
+      ]],
+      ['pin', 'A pin', 'Say what you like about it', [
+        ['Four answers, made from the picture', 'Its colour, its shape, its feeling, or what it’s made of. The buttons are cut from the pin you’re looking at.'],
+        ['The pins below change to match', 'Today “More to explore” is one mixed list. Here it’s an answer to what you picked.'],
+        ['Mix two pins', 'The colour of this one, the shape of that one.', 'new'],
+      ]],
+      ['board', 'A board', 'A table, not a grid', [
+        ['Move things around', 'Today every pin is the same small square. Here you can drag them, and make the good ones bigger.'],
+        ['The colours are pulled out for you', 'They follow the biggest pins. Tap one to copy it.', 'new'],
+        ['Tidy up when you’re done', 'One tap lines everything up. Another puts it back.', 'new'],
+      ]],
+    ],
+    jump: [['home', 'Home'], ['pin', 'A pin'], ['board', 'A board']],
+    tasks: [['It’s the shape you like, not the colour', 'Tell Pinterest.', 'Tap any pin, then its shape.'], ['Mix two pins', 'Take something from each.', 'On a pin, tap Mix with another pin, then pick one below.'], ['Your board is a mess', 'Fix it with one tap.', 'Board, then Tidy up.']],
+    colours: [['#e60023', 'Red', 'Only for saving and for what you picked'], ['#ffffff', 'White', 'The wall'], ['#f3f1ee', 'Table', 'Under a board, so it feels like a desk'], ['#111111', 'Black', 'Words and the main button']],
+    font: ['Inter', 'Inter', 'Pinterest’s own typeface isn’t free to use. Inter is close and free.', 'What do you like about it?'],
+    sound: 'Every pin is my own work: posters, coffee packaging, cake boxes and buildings.',
+    why: ['How big is the guess?', 'Early in 2026 Pinterest reported 631 million people a month and more than 80 billion searches a month. That’s a lot of people trying to put a look into words.', ['Read the results on Yahoo Finance', 'https://finance.yahoo.com/markets/stocks/articles/pinterest-q1-2026-earnings-beat-144322259.html']],
+    cost: ['What it costs', 'Somebody has to label every picture. The 65 here were done one at a time. For billions of pins a computer would do it, and it would get some wrong.'],
+    test: ['What I’d test first', 'Whether people answer the question at all, or scroll straight past it. If they do, it has to work without an answer.'],
+  },
+  facebook: {
+    intro: 'It’s called Facebook, so I made it a book of faces. The people you know are the home screen. You tap a face to hear from them, and when you’ve heard from everyone, it stops.',
+    tones: ['#ffffff', '#ffe29a', '#cfe2ff'],
+    screens: [
+      ['home', 'Home', 'A book of faces', [
+        ['Faces, not posts', 'Closest people are first and biggest. If someone said something there’s a small picture on their face. If they didn’t, they’re in black and white.'],
+        ['It counts people', 'Today it starts with a page you don’t follow. Mine starts with a number you can finish.'],
+        ['No Reels in the middle', 'So the feed can finish. After the last post it says “That’s everyone”.', 'gone'],
+      ]],
+      ['bell', 'Notifications', 'Sorted by what needs you', [
+        ['People talking to you, first', 'With a box to answer right there. Today they’re in the same list as everything else.'],
+        ['Everything else is one line', 'New listings, popular posts and reels share one row. It opens if you want it.'],
+        ['Plans have their own place', 'Today a birthday can end up at the bottom of the list. Here it’s under Coming up.'],
+      ]],
+      ['post', 'New post', 'You can see who will see it', [
+        ['Slide to choose who it’s for', 'Today it’s a small button that says Friends. Here you see their faces.'],
+        ['The button says it again', '“Share with 8 people.” The eight options in today’s list are gone, because you came here to say something.'],
+      ]],
+    ],
+    jump: [['home', 'Home'], ['week', 'This week'], ['post', 'New post'], ['bell', 'Notifications']],
+    tasks: [['Nani asked if you’re eating properly', 'Answer her.', 'For you, then write under her message.'], ['Hear from everyone', 'All seven of them. You can, because it ends.', 'On Home, tap Farah. Then keep pressing Next.'], ['Post something only family will see', 'Not your boss.', 'Post, leave it on Family, then Share.']],
+    colours: [['#0866ff', 'Blue', 'Anything new, and the main button'], ['#e9f1ff', 'Pale blue', 'Places you can write'], ['#ffffff', 'White', 'Everything else'], ['#0b1c33', 'Ink', 'Words. Softer than black on faces']],
+    font: ['Inter', 'Inter', 'Facebook uses your phone’s own typeface. Inter looks close to it on any computer.', 'That’s everyone'],
+    sound: 'The people are made up, and so are their faces. The photos were made with ChatGPT.',
+    why: ['Are friends really being crowded out?', 'By Meta’s own count, posts from friends took 22% of the time people spent on Facebook in 2023, and 17% in 2025.', ['See Meta’s slides on SlideShare', 'https://www.slideshare.net/slideshow/meta-s-opening-statement-ftc-v-meta-platforms-inc/277951345']],
+    cost: ['What it costs', 'A feed that ends means less scrolling and fewer adverts. Facebook would have to want that, and it’s a big ask.'],
+    test: ['What I’d test first', 'What this looks like for someone whose friends hardly post. Two posts and “That’s everyone” could feel lonely.'],
+  },
+  youtube: {
+    intro: 'You open YouTube for one thing and look up an hour later. In mine nothing plays because the app felt like it. Everything on the screen is there because you picked it.',
+    tones: ['#ffffff', '#ffd0d0', '#ffe08a'],
+    screens: [
+      ['home', 'Home', 'Only people you follow', [
+        ['One film at a time, and it’s moving', 'Today a stranger’s video is first. In mine it’s a row of covers from people you follow, already playing without sound.'],
+        ['It remembers where you stopped', 'Today that’s under You, then History. Here it’s a strip of the film with the place marked. An advert sits there now.'],
+        ['You decide how many Shorts', 'Slide it to five and you get five. Slide it to nothing and they’re gone.'],
+      ]],
+      ['watch', 'Watching', 'You can see the whole film at once', [
+        ['Drag the film, not a red line', 'The line is three pixels tall. Mine is a strip of the actual pictures, so you can see where you’re going.'],
+        ['Comments sit where they happened', 'Somebody says “the floodlights”. You tap their face and you’re there.'],
+        ['After this: nothing', 'Unless you put something there yourself.'],
+      ]],
+      ['channel', 'A channel', 'It feels like somebody’s place', [
+        ['The film is the front door', 'Today it’s a thin banner and a round photo. In mine the work fills the screen.'],
+        ['The pictures move', 'So you know what a video is before you open it.'],
+        ['Playlists are piles', 'With how long the whole pile takes.'],
+      ]],
+    ],
+    jump: [['home', 'Home'], ['watch', 'Watching'], ['channel', 'A channel']],
+    tasks: [['Find the moment with the floodlights', 'Without watching the whole thing.', 'Watching, then tap one of the faces on the strip, or drag the strip.'], ['No Shorts today', 'None at all.', 'On Home, slide the number of Shorts down to nothing.'], ['Line up two films', 'Then it stops by itself.', 'On Home, tap the plus on two of the covers.']],
+    colours: [['#ff0033', 'Red', 'How far you got, and what’s next'], ['#0f0f0f', 'Black', 'Behind a film'], ['#ffffff', 'White', 'Home'], ['cover', 'The film', 'The watching screen takes its colour from what’s on']],
+    font: ['Figtree', 'Figtree', 'YouTube’s own typeface isn’t free to use. Figtree is close and free.', 'After this: nothing'],
+    sound: 'The six films are real recordings of websites I made. The other channels, the people and what they say are made up.',
+    why: ['Doesn’t YouTube do this already?', 'Partly. Since April 2026 you can set your Shorts limit to zero minutes. It’s a few menus into Settings, the Shorts tab stays, and you can tap past the limit. I put the number on Home and made it stick.', ['Read about it on Android Central', 'https://www.androidcentral.com/apps-software/youtube/youtube-now-offers-a-way-to-turn-off-shorts-sort-of']],
+    cost: ['What it costs', 'Autoplay and suggestions are how small channels get found, and how YouTube earns. New people would need a proper place of their own.'],
+    test: ['What I’d test first', 'Whether the strip works on a two hour film. Twenty pictures are plenty for a short one, and nowhere near enough for that.'],
+  },
+  whatsapp: {
+    intro: 'You wake up to 143 messages in the family group. Ninety-six are good mornings, one is a question for you. In mine you see the question.',
+    tones: ['#ffffff', '#fff0c2', '#cfdcff'],
+    screens: [
+      ['home', 'Home', 'People who are waiting for you', [
+        ['Answer without opening anything', 'Nani’s message is seventh in today’s list. In mine she’s on top, with a box to answer her right there.'],
+        ['Groups get one line each', 'It says what’s in there for you. Often that’s nothing.'],
+      ]],
+      ['group', 'A group', 'What you missed, sorted', [
+        ['Somebody asked you something', 'It was the third message out of 143. One tap answers it, and your face joins the others.'],
+        ['All the photos in one pile', 'Throw one aside to see the next.'],
+        ['96 good mornings, in one heap', 'They’re not deleted. Your uncle worked hard on those. Tap the heap if you want them all.'],
+      ]],
+      ['chat', 'A chat', 'It knows what time it is over there', [
+        ['Her sky, not yours', 'It’s morning here and 11 at night in Toronto. Today you’d have to work that out.'],
+        ['Slide it to when she’s up', 'The sky changes as you move it.', 'new'],
+        ['The button tells you the truth', 'Send now, and maybe wake them. Or send at 8:00, her time.'],
+      ]],
+    ],
+    jump: [['home', 'Waiting for you'], ['group', 'Family'], ['chat', 'Farah']],
+    tasks: [['Nani asked if you’re eating properly', 'Answer her from the first screen.', 'Waiting for you, then write under her message.'], ['Lunch on Sunday?', 'Tell the family you’re coming.', 'Family, then Yes, I’ll be there.'], ['Write to Farah without waking the baby', 'It’s late where she is.', 'Farah, slide towards When she’s up, then send.']],
+    colours: [['#25d366', 'Green', 'Somebody is waiting for you'], ['#c9f7d3', 'Pale green', 'Things you wrote'], ['#ffffff', 'White', 'Everything else'], ['#08170e', 'Ink', 'Words and the main button']],
+    font: ['Inter', 'Inter', 'WhatsApp uses your phone’s own typeface. Inter looks close to it on any computer.', 'Nobody is waiting'],
+    sound: 'The people and the messages are made up, and the faces and photos were made with ChatGPT. I drew the good mornings.',
+    why: ['Doesn’t WhatsApp do this already?', 'It has Message Summaries. You turn them on, and Meta’s AI writes a short list of what you missed. Mine isn’t something to read. It’s the few things you have to do something about.', ['Read about it on WhatsApp’s blog', 'https://blog.whatsapp.com/catch-up-on-conversations-with-private-message-summaries']],
+    cost: ['What it costs', 'Something has to read the messages to sort them, and WhatsApp messages are private. It would have to happen on your phone and nowhere else.'],
+    test: ['What I’d test first', 'What happens when it’s wrong. If it hides a real question behind the good mornings once, nobody will trust it again.'],
+  },
+};

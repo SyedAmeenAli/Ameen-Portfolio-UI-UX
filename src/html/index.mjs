@@ -1,0 +1,10 @@
+import { PROJECTS, REDESIGNS } from './lib.mjs';
+import { home } from './home.mjs';
+import { casePage, workPage } from './cases.mjs';
+import { brandPage } from './brands.mjs';
+import { redesignPage, redesignsPage } from './redesigns.mjs';
+import { playPage } from './play.mjs';
+import { aboutPage, lostPage } from './about.mjs';
+import { worldsPage } from './worlds.mjs';
+import { logosPage } from './logos.mjs';
+export const pages = (assets) => [['/', home(assets)], ['/work', workPage(assets)], ['/redesigns', redesignsPage(assets)], ['/play', playPage(assets)], ['/worlds', worldsPage(assets)], ['/logos', logosPage(assets)], ['/about', aboutPage(assets)], ['/404.html', lostPage(assets)], ...PROJECTS.filter((p) => p.depth).map((p) => ['/work/' + p.slug, (p.brand ? brandPage : casePage)(p)(assets)]), ...REDESIGNS.map((r) => ['/redesign/' + r.slug, redesignPage(r)(assets)])];

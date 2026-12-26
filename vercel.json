@@ -1,0 +1,120 @@
+{
+  "framework": null,
+  "installCommand": "npm install",
+  "buildCommand": "node build.mjs",
+  "outputDirectory": "dist",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "headers": [
+    {
+      "source": "/(js|css|fonts)/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(img|film)/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/contact",
+      "destination": "/about",
+      "permanent": false
+    },
+    {
+      "source": "/work/logos",
+      "destination": "/logos",
+      "permanent": false
+    },
+    {
+      "source": "/work/motion",
+      "destination": "/logos",
+      "permanent": false
+    },
+    {
+      "source": "/work/motion/:rest*",
+      "destination": "/logos",
+      "permanent": false
+    },
+    {
+      "source": "/work/posters",
+      "destination": "/play",
+      "permanent": false
+    },
+    {
+      "source": "/work/illustration",
+      "destination": "/play",
+      "permanent": false
+    },
+    {
+      "source": "/work/social",
+      "destination": "/play",
+      "permanent": false
+    },
+    {
+      "source": "/work/thumbnails",
+      "destination": "/play",
+      "permanent": false
+    },
+    {
+      "source": "/work/branding",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/work/brand-experience",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/work/packaging",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/work/typography",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/work/colours",
+      "destination": "/work",
+      "permanent": false
+    },
+    {
+      "source": "/work/branding/monas-baking",
+      "destination": "/work/monas",
+      "permanent": false
+    },
+    {
+      "source": "/work/branding/aqarati",
+      "destination": "/work/aqarati",
+      "permanent": false
+    },
+    {
+      "source": "/work/branding/laundrygo",
+      "destination": "/work/laundrygo",
+      "permanent": false
+    },
+    {
+      "source": "/work/branding/motif",
+      "destination": "/work/motif",
+      "permanent": false
+    },
+    {
+      "source": "/work/branding/:rest*",
+      "destination": "/work",
+      "permanent": false
+    }
+  ]
+}

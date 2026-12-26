@@ -1,0 +1,23 @@
+/* key, name, his name for the kind of mark, how it is put together, what it does, background, ink, third colour, wide tile */
+export const LOGOS = [
+  ['flares', 'Mine', 'Letter', 'An A in flared trousers. Two legs, one waist and a pair of pink shoes. It’s for Ameen, and for Ali.', 'It walks. Lead it left or right.', '#ff5c86', '#170309', '#ffffff', 'big'],
+  ['geo-fox', 'Wilora', 'Mascot mark', 'Two triangles for the ears and one long one for the face. The pale parts are only the background showing through.', 'It’s watching you. Tap it to make it blink.', '#ff7a2b', '#1f0d05', '#ffe9d0'],
+  ['oculis', 'Oculis', 'Isotype', 'An eye with seven lashes that spread like light. The one in the middle is the tallest.', 'It follows you, and the lashes lean your way.', '#f6c445', '#1b1464', '#fff6d6'],
+  ['heron', 'Herone', 'Imagotype', 'Four feathers, a wing, a neck and a leg. Seven strokes are enough to see a heron.', 'Come close and it flaps.', '#bfe5d8', '#0f3b34', '#ffffff'],
+  ['interlock', 'Drevo', 'Monogram', 'The D and the R share one gap in the middle, so neither can leave without breaking the other.', 'Point at a letter to fill it in.', '#5b0f2b', '#ffd9c7', '#ff6b3d'],
+  ['fluidra', 'Fluidra', 'Liquid lettering', 'Letters poured instead of drawn. There isn’t one straight edge in it.', 'Push the letters. They’re still wet.', '#6a35ff', '#ffe95c', '#ffffff', 'wide'],
+  ['octopus', 'Pelagos', 'Illustrative mark', 'Six arms, the same on both sides, and a ball to keep them busy.', 'Move the ball around for it.', '#ff6f61', '#2a0a3f', '#ffd9d2'],
+  ['mark-09', 'Nexora', 'Negative space', 'A door, six steps and a star. The steps aren’t drawn. They’re cut out of the door.', 'Go up and down to light the stairs.', '#0e2a6b', '#ffd84d', '#ffffff'],
+  ['lion-shield', 'Veridian', 'Heraldic mark', 'A shield left open at the top so the crown has somewhere to sit. The face is made of mane.', 'Tap it and it roars.', '#c93510', '#fff1da', '#5a0d00'],
+  ['hexagon', 'Hexora', 'Geometric isotype', 'One hexagon cut into three pieces. They only hold together in this order.', 'Pull it apart. It locks again when you leave.', '#d7ccff', '#2b1a8a', '#ff5c39'],
+  ['vyrncx', 'Kynora', 'Continuous line', 'One line, from the top of the arm to the end of the leg, without lifting the pen.', 'Pluck it like a string. Tap to draw it again.', '#0b6e6e', '#ffe6cf', '#ffffff'],
+  ['star-icon', 'Lumora', 'Retro lettering', 'The leg of the R runs back under the whole word and curls at both ends.', 'Run along the letters.', '#a11237', '#ffe3b3', '#ffffff', 'wide'],
+  ['assemble', 'Aurvia', 'Hidden letter', 'There’s a second A in the gap of the first one.', 'Come close to see it light up.', '#123c2c', '#c6f27a', '#ff7a4d'],
+  ['castle-flag', 'Ironhold', 'Vintage badge', 'A tower inside two rings, with the promise lettered around the edge.', 'Turn the ring, and the flag goes up.', '#b7c9d8', '#1d2c3a', '#d6301f'],
+  ['penrose', 'Parallax', 'Optical illusion', 'A triangle that can’t exist. Follow one side and it ends up behind itself.', 'Turn it a third at a time.', '#ffd0e4', '#b4002f', '#ffffff'],
+  ['leaf-l', 'Levaré', 'Minimal luxury', 'An L with most of its foot missing. A leaf fills the space and you read the rest.', 'Blow on the leaf. Tap and it falls.', '#d9ecc0', '#1c4020', '#5fa83a'],
+  ['mark-19', 'Raven & Co.', 'Heritage emblem', 'The branch holds the bird up and ties it to the ring, so it all prints as one stamp.', 'It keeps an eye on you.', '#8fb4d9', '#10182b', '#ffffff'],
+  ['stencil', 'Quadra', 'Experimental type', 'How much of a letter can you cut away before nobody can read it? This much.', 'Push the pieces out of place.', '#ffffff', '#e2231a', '#000000'],
+  ['altivia', 'Altivia', 'Emblem', 'A road, three peaks and a star inside one circle. The road is just the paper left alone.', 'Carry the star across the sky.', '#1f4fd8', '#fff3c4', '#ffffff'],
+  ['zayka', 'Zayka', 'Monogram', 'A Z, an arch and a flame, all in one thickness of line.', 'Fan the flame.', '#ffcf4a', '#7a1200', '#e8400c'],
+];
